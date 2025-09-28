@@ -1,0 +1,2 @@
+# Fully-kiosk
+Fully Browser
